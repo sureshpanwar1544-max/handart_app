@@ -1,0 +1,47 @@
+/* ui/styles.css */
+
+/* Page background + spacing */
+.main .block-container {
+  padding-top: 1.25rem;
+  padding-bottom: 2rem;
+  max-width: 1400px;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+  border-right: 1px solid rgba(49,51,63,0.12);
+}
+
+/* Headings */
+h1, h2, h3 {
+  letter-spacing: 0.2px;
+}
+
+/* “Table header row” look for custom row table */
+.hd-row {
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: rgba(49,51,63,0.06);
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+/* Each data row card */
+.row-card {
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(49,51,63,0.10);
+  background: rgba(255,255,255,0.02);
+  margin-bottom: 8px;
+}
+
+/* Make Streamlit buttons a bit tighter */
+.stButton > button {
+  padding: 0.45rem 0.75rem;
+  border-radius: 10px;
+}
+
+/* Success/Info boxes a bit rounded */
+div[data-testid="stAlert"] {
+  border-radius: 12px;
+}
